@@ -126,7 +126,7 @@ More than a rice. A complete automated Linux workstation for developers.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00c6ff/santy8ap" alt="Santiago's Github Chart" width="100%" />
+  <img src="https://raw.githubusercontent.com/santy8ap/santy8ap/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
 </p>
 
 ---
