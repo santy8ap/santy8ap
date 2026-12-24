@@ -125,9 +125,9 @@ More than a rice. A complete automated Linux workstation for developers.
 
 ## 📈 Contribution Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=santy8ap&bg_color=0d1117&color=00c6ff&line=00c6ff&point=ffffff&area=true&hide_border=true" width="100%" />
-</div>
+<p align="center">
+  <img src="https://ghchart.rshah.org/00c6ff/santy8ap" alt="Santiago's Github Chart" width="100%" />
+</p>
 
 ---
 
