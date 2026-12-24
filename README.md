@@ -1,92 +1,154 @@
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Santiago%20Ochoa&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-<img src="https://visitor-badge.laobi.icu/badge?page_id=santy8ap.santy8ap&right_color=hotpink" />
+<!-- BANNER SUPERIOR -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=230&section=header&text=Santiago%20Ochoa&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20React%20%E2%80%A2%20Next.js%20%E2%80%A2%20Linux&descAlignY=58&descSize=17" width="100%"/>
+</p>
 
-# 👋 Hola — soy Santiago
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=santy8ap&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
+  <img src="https://img.shields.io/github/followers/santy8ap?label=Followers&style=flat&color=0e75b6" alt="followers" />
+</p>
 
-<picture align="right" height="150">
-  <source media="(prefers-color-scheme: dark)" srcset="https://c.tenor.com/x9wBsDxbKwAAAAAC/tenor.gif">
-  <source media="(prefers-color-scheme: light)" srcset="https://c.tenor.com/x9wBsDxbKwAAAAAC/tenor.gif">
-  <img height="150" src="https://i.pinimg.com/originals/94/ea/c8/94eac835763ea2c2b63c069cedbed22f.gif">
-</picture>
+<!-- TYPING EFFECT -->
+<p align="center">
+  <a href="https://github.com/santy8ap"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=I+build+fast%2C+modern+web+apps+with+React+%26+Next.js;I+automate+servers+%26+workflows+with+Linux+%26+Bash;Clean+Code.+Great+UI.+Real+Results.;Open+to+Work+%E2%80%94+Let's+build+something+great!+%F0%9F%9A%80" alt="Typing SVG" /></a>
+</p>
 
-💻 **Frontend Developer** — React, TypeScript, Next.js y Tailwind CSS.  
-🐧 **Linux SysAdmin** — Arch Linux, servidores, redes y automatización.  
-🚀 Construyendo interfaces y sistemas que funcionan de verdad.  
-🔧 Homelab con Hyprland + Caelestia — porque el entorno importa.
+<p align="center">
+  <a href="mailto:santy8aposso@gmail.com"><img src="https://img.shields.io/badge/OPEN_TO_WORK-REMOTE_%7C_FULL--TIME_%7C_FREELANCE-brightgreen?style=for-the-badge&logo=briefcase&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🔧 Tech Stack
+## 🚀 About Me
 
-### Frontend
+<img align="right" height="270" width="320" alt="coding gif" src="https://user-images.githubusercontent.com/74038190/229223263-cf5e41ea-aa08-43d8-9e11-7e82b731358a.gif">
+
+I'm a **Frontend Developer** focused on building fast, clean and scalable experiences with **React, Next.js, TypeScript and Tailwind CSS**.
+
+I also work as a **Linux SysAdmin (Arch, Bash, Docker, Homelab)**, so I understand apps end-to-end: from UI to server.
+
+> I don't just make things look good — I make them fast, responsive and production-ready.
+
+- 🔭 Currently building: **Solaxy MVP** with Next.js + TypeScript
+- 🌱 Currently learning: **Next.js Server Actions, Testing & Docker**
+- 💼 Open to: **Junior Frontend / Full-Stack, Internships & Freelance**
+- 📫 Contact me: **santy8aposso@gmail.com**
+- ⚡ Fun fact: I use **Arch + Hyprland + Neovim** daily. My environment *is* my superpower.
+- 🌎 Based in LATAM — Available Remote Worldwide
+
+<br clear="right"/>
+
+---
+
+## 💼 What I Can Do For You
+
+| ⚛️ Frontend Development | 🔌 Backend & APIs | 🐧 Linux & DevOps |
+| :--- | :--- | :--- |
+| React, Next.js, TypeScript | Node.js, REST APIs, Auth | Arch Linux, Bash Scripting |
+| Responsive, Pixel-Perfect UI | MySQL, MongoDB | Docker, Nginx, SSH, Networks |
+| Tailwind, SEO, Performance 95+ | Clean Architecture & MVC | Automation & Homelab Servers |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,mongodb,mysql,docker,git,github,linux,bash,neovim,vscode,postman&perline=10" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+</p>
+
+---
+
+## 🔥 Featured Projects
+
 <div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-0d0d0d?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d0d0d?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-0d0d0d?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0d0d0d?style=for-the-badge&logo=next.js&logoColor=ffffff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0d0d0d?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-
+  <a href="https://github.com/santy8ap/solaxy-mvp">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=santy8ap&repo=solaxy-mvp&theme=tokyonight&hide_border=true&bg_color=0D1117&border_radius=12" width="440px" />
+  </a>
+  <a href="https://github.com/santy8ap/my-arch-linux-dotfile-caelestia">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=santy8ap&repo=my-arch-linux-dotfile-caelestia&theme=tokyonight&hide_border=true&bg_color=0D1117&border_radius=12" width="440px" />
+  </a>
 </div>
 
-### Backend & DevOps
-<div align="center">
+### 1. 🌌 Solaxy MVP — Startup-Ready Web Platform
 
-![Node.js](https://img.shields.io/badge/Node.js-0d0d0d?style=for-the-badge&logo=node.js&logoColor=339933)
-![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=3776AB)
-![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=2496ED)
-![MySQL](https://img.shields.io/badge/MySQL-0d0d0d?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d0d0d?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Git](https://img.shields.io/badge/Git-0d0d0d?style=for-the-badge&logo=git&logoColor=F05032)
+<p align="center">
+  <a href="https://solaxy-mvp.vercel.app"><img src="https://img.shields.io/badge/🚀_LIVE_DEMO-solaxy--mvp.vercel.app-00C6FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/santy8ap/solaxy-mvp"><img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-black?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-</div>
+Modern, scalable MVP built to validate a startup idea fast without sacrificing quality.
 
-### Linux & Tools
-<div align="center">
+- ⚡ Built with **Next.js 14 (App Router) + TypeScript**
+- 🎨 Fully responsive UI system with **Tailwind CSS**
+- 🧩 Reusable components, clean folders, SEO optimized
+- 🚀 Deployed on Vercel: **[solaxy-mvp.vercel.app](https://solaxy-mvp.vercel.app)**
 
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-0d0d0d?style=for-the-badge&logo=archlinux&logoColor=1793D1)
-![Linux](https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Hyprland](https://img.shields.io/badge/Hyprland-0d0d0d?style=for-the-badge&logo=wayland&logoColor=FFBC42)
-![Neovim](https://img.shields.io/badge/Neovim-0d0d0d?style=for-the-badge&logo=neovim&logoColor=57A143)
+`Next.js` `TypeScript` `Tailwind` `Vercel`
 
-</div>
+### 2. ❄️ Arch + Hyprland Dotfiles — Full Dev Environment Automation
+More than a rice. A complete automated Linux workstation for developers.
+
+- ⚙️ One-command install with **Bash scripting**
+- 🖥️ **Hyprland + Caelestia + Waybar** — minimal, fast, beautiful
+- 🐚 Fish shell, Fastfetch, Neovim, custom keybinds
+- 📦 Shows my skills in **automation, Linux admin & DX**
+
+`Arch Linux` `Hyprland` `Bash` `Python` `Fish`
+
+👉 **[View Code](https://github.com/santy8ap/my-arch-linux-dotfile-caelestia)**
 
 ---
 
 ## 📊 GitHub Stats
+
 <div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=santy8ap&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=santy8ap&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=santy8ap&theme=radical&hide_border=true&background=0D1117)
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=santy8ap&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&border_radius=12&rank_icon=github&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santy8ap&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&border_radius=12&langs_count=7" />
+  <br/>
+  <img height="165" src="https://streak-stats.demolab.com?user=santy8ap&theme=tokyonight&hide_border=true&background=0D1117&border_radius=12" />
 </div>
 
 ---
 
-## 📌 Proyectos Destacados
+## 📈 Contribution Activity
 
-- **[Bitcoin Price Tracker](https://github.com/santy8ap/ProyectoIntegrador_RutaBasica)**  
-  💱 Plataforma web para consultar el precio de Bitcoin en tiempo real, con registro de usuarios y simulación de transacciones. Stack: HTML, CSS, JavaScript, CoinGecko API.
-
-- **[Arch Linux Dotfiles](https://github.com/santy8ap/my-arch-linux-dotfile-caelestia)**  
-  🎨 Configuración completa de Hyprland + Caelestia con scripts de instalación. Setup minimalista para Arch Linux con fish shell y fastfetch.
-
----
-
-## 📫 Conecta Conmigo
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/santiago-ochoa-b93b98340)
-[![Gmail](https://img.shields.io/badge/Gmail-0d0d0d?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:santy8aposso@gmail.com)
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=santy8ap&bg_color=0d1117&color=00c6ff&line=00c6ff&point=ffffff&area=true&hide_border=true" width="100%" />
 </div>
 
 ---
 
+## 📫 Let's Work Together — I'm Available Now!
+
+<p align="center">
+  I'm currently looking for my next opportunity as a <b>Frontend Developer</b>.<br/>
+  If you need someone who ships fast, writes clean code and understands Linux & deployment — let's talk.
+</p>
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=120&section=footer"/>
+
+[![Email](https://img.shields.io/badge/Email-santy8aposso@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santy8aposso@gmail.com)
+
+**📧 santy8aposso@gmail.com**
+
 </div>
+
+<p align="center"><i>"First, solve the problem. Then, write the code." — John Johnson</i></p>
+
+<!-- BANNER INFERIOR -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=120&section=footer" width="100%"/>
+</p>
